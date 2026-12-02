@@ -1,5 +1,7 @@
 # Guéranger, The Liturgical Year: the opening chapters of each season
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762083.svg)](https://doi.org/10.5281/zenodo.24762083)
+
 The opening chapters of each season (the history, mystery and practice of Advent, Christmas, Septuagesima, Lent, Passiontide and Holy Week, Paschal Time and Time after Pentecost) from Dom Prosper Guéranger's *The Liturgical Year*, the classic commentary on the Church's year.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -77,7 +79,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762083](https://doi.org/10.5281/zenodo.24762083), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762084](https://doi.org/10.5281/zenodo.24762084)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
